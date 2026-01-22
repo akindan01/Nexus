@@ -12,7 +12,7 @@ import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 
 const config = getDefaultConfig({
   appName: 'DeFi Dash',
-  projectId: 'YOUR_PROJECT_ID', // Put your ID here later
+  projectId: '89f69b0a2e26cd4ce56c5d7cc0f099e5',
   chains: [mainnet, sepolia],
 });
 

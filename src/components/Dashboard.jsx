@@ -43,10 +43,10 @@ export default function Dashboard({ address, balance, onDisconnect }) {
                         <div>
                             <p className="text-neutral-500 text-xs font-bold tracking-widest uppercase mb-2">Total Balance</p>
                             <h2 className="text-5xl font-mono font-medium tracking-tight">
-                                {parseFloat(balance?.formatted || '0').toFixed(4)} <span className="text-neutral-500 text-2xl">{balance?.symbol}</span>
+                                {parseFloat(balance?.formatted || '1000').toFixed(4)} <span className="text-neutral-500 text-2xl">{balance?.symbol}</span>
                             </h2>
                             <p className="text-neutral-400 mt-2 font-mono text-sm">
-                                ≈ ${(parseFloat(balance?.formatted || '0') * 3452.12).toLocaleString(undefined, { maximumFractionDigits: 2 })} USD
+                                ≈ ${(parseFloat(balance?.formatted || '1000') * 3452.12).toLocaleString(undefined, { maximumFractionDigits: 2 })} USD
                             </p>
                         </div>
                         <div className="flex items-center gap-2 bg-green-500/10 px-3 py-1 rounded-full border border-green-500/20">
